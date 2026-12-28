@@ -13,6 +13,7 @@ Saya menjalankan latihan navigasi direktori di lingkungan **Debian GNU/Linux 12 
 ## Artefak Perintah & Keluaran
 
 ![PWD dan OS](./1.%20pwd.png)
+``` text
 
 $ pwd
 /root
