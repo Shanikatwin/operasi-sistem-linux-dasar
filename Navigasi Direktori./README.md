@@ -19,7 +19,9 @@ $ pwd
 /root
 $ cat /etc/os-release | grep PRETTY_NAME
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
-
+```
+![Navigasi cd tmp dan projek-web](./2.%20cd%20tmp.png)
+``` text
 $ cd /tmp && pwd
 /tmp
 $ cd ~/lab-navigasi/projek-web && pwd
