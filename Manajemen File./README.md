@@ -10,15 +10,26 @@ Saya melanjutkan latihan pada struktur `~/lab-navigasi/projek-web` di Debian 12 
 - Menghapus `src/index.html` (`rm`) dan `logs/archive/assets-copy` (`rm -rf`), lalu memverifikasi hasil akhir dengan `tree -a`
 
 ## Artefak Perintah & Keluaran
-
-
+![Membuat file dan direktori](./1.%20Membuat%20file%20%26%20direktori%20.png)
 ```text
 $ mkdir -p src/components logs/archive
 $ touch src/index.html src/app.js assets/logo.svg logs/app.log
+$ ls -la src assets logs assets:
+```
+![Menyalin file dan direktori](./2.%20Menyalin%20file%20.png)
+```
 $ cp src/app.js src/app.backup.js
 $ cp -r assets logs/archive/assets-copy
+$ ls -la src logs/archive logs/archive:
+```
+![Memindahkan dan mengganti nama](./3.%20memindahkan%20dan%20ganti%20nama.png)
+```
 $ mv src/app.backup.js src/main.js
 $ mv logs/app.log logs/archive/app-2026.log
+$ ls -la src logs logs/archive logs:
+```
+![Menghapus file, direktori, dan verifikasi tree](./4.%20menghapus%20file%20direktori.png)
+```
 $ rm src/index.html
 $ rm -rf logs/archive/assets-copy
 $ tree -a ~/lab-navigasi/projek-web
