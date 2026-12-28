@@ -26,7 +26,9 @@ $ cd /tmp && pwd
 /tmp
 $ cd ~/lab-navigasi/projek-web && pwd
 /root/lab-navigasi/projek-web
-
+``` 
+![Isi direktori ls -la dan ls -lh](./3.%20ls%20-la.png)
+``` 
 $ ls -la
 total 20
 drwxr-xr-x 5 root root 4096 Dec 27 22:22 .
@@ -39,7 +41,9 @@ $ ls -lh src assets logs
 assets: total 0
 logs:   total 0
 src:    total 0
-
+``` 
+![Struktur folder tree -a](./4.%20tree.png)
+``` 
 $ tree -a ~/lab-navigasi
 /root/lab-navigasi
 └── projek-web
@@ -47,14 +51,18 @@ $ tree -a ~/lab-navigasi
     ├── logs
     └── src
 5 directories, 0 files
-
+``` 
+![Navigasi cd src, cd -, dan cd ..](./5.%20cd%20src.png)
+``` 
 $ cd src && pwd
 /root/lab-navigasi/projek-web/src
 $ cd -
 /root/lab-navigasi/projek-web
 $ cd .. && pwd
 /root/lab-navigasi
-
+``` 
+![Stack direktori pushd, dirs -v, dan popd](./6.%20pushd.png)
+``` 
 $ pushd ~/lab-navigasi/projek-web/assets
 $ pushd ~/lab-navigasi/projek-web/logs
 $ dirs -v
@@ -63,9 +71,9 @@ $ dirs -v
  2  ~
 $ popd && pwd
 /root/lab-navigasi/projek-web/assets
-```[cite: 1, 2, 3, 4, 5, 6, 7]
+```
 
 ## Satu keputusan teknis
-Saya memilih `pushd`/`popd` saat berpindah antara `assets` dan `logs` dibanding `cd ..` berulang karena `dirs -v` menjaga urutan stack (`0: logs`, `1: assets`, `2: ~`), sehingga saat `popd` dijalankan posisi langsung kembali ke `~/lab-navigasi/projek-web/assets` tanpa risiko salah tingkat kedalaman[cite: 1, 7].
+Saya memilih `pushd`/`popd` saat berpindah antara `assets` dan `logs` dibanding `cd ..` berulang karena `dirs -v` menjaga urutan stack (`0: logs`, `1: assets`, `2: ~`), sehingga saat `popd` dijalankan posisi langsung kembali ke `~/lab-navigasi/projek-web/assets` tanpa risiko salah tingkat kedalaman.
 
 
