@@ -11,7 +11,7 @@ Saya menjalankan latihan navigasi direktori di lingkungan **Debian GNU/Linux 12 
 - **`pushd`, `dirs -v`, & `popd`:** Mengelola antrean direktori saat melompat dari `assets` ke `logs` lalu kembali ke `assets`.
 
 ## Artefak Perintah & Keluaran
-```text
+
 ![PWD dan OS](./1.%20pwd.png)
 
 $ pwd
